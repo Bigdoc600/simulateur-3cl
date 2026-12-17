@@ -26,7 +26,7 @@ input,select{width:100%;font:inherit;padding:8px;border:1px solid var(--line);bo
 .bar i{display:block;height:7px;border-radius:4px}.b0{background:var(--or)}.b1{background:var(--acc)}
 .gain{margin:12px 0 0;padding:10px;border-left:4px solid var(--or);background:var(--orl);border-radius:10px;font-size:.92rem}
 .s2{font-size:.8rem;color:var(--mut);margin-top:4px}input[type=range]{padding:0;accent-color:var(--acc)}.tabs{display:flex;gap:6px;margin:0 0 12px}.tabs button,.btn{flex:1;font:600 .95rem system-ui,sans-serif;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}.tabs button.on{background:var(--acc);color:var(--accf);border-color:var(--acc)}.btn{background:var(--or);color:#fff;border-color:var(--or);width:100%;margin-top:12px}[hidden]{display:none!important}details{font-size:.82rem;color:var(--mut)}li{margin:3px 0}
-select option{color:#111;background:#eaf5ff}</style></head><body><main>
+select option{color:#111;background:#eaf5ff}footer.lg{font-size:.78rem;color:var(--mut);text-align:center;line-height:1.5;margin:6px 0 24px;padding:0 6px}footer.lg b{color:var(--or)}</style></head><body><main>
 <h1>Simulateur 3CL avant / après travaux</h1>
 <p class="s">Pré-diagnostic inspiré de la méthode 3CL-DPE 2021. Ce n’est pas un DPE officiel : les valeurs sont simplifiées.</p>
 <nav class="tabs"><button id="t0" class="on">1 · Occupant</button><button id="t1">2 · Simulation</button><button id="t2">3 · Aides</button></nav>
@@ -63,8 +63,10 @@ select option{color:#111;background:#eaf5ff}</style></head><body><main>
 <li>Arrêté du 31 mars 2021 et annexe « Méthode de calcul 3CL-DPE 2021 » (Légifrance, mise à jour d’octobre 2021).</li>
 <li>Seuils des étiquettes A à G en énergie primaire et en CO₂ : la classe la plus défavorable l’emporte (réforme de juillet 2021).</li>
 <li>Électricité : 1,9 en énergie primaire depuis le 1er janvier 2026 (arrêté du 13 août 2025), contre 2,3 avant.</li>
+<li>Mentions légales : © 2026 Stéphane Thevenot, tous droits réservés. Outil gratuit à usage non modifiable (voir le fichier LICENSE). Pré-diagnostic indicatif, sans valeur de DPE officiel.</li>
 <li>Limites : coefficients U, degrés-heures, apports gratuits (20 %), ponts thermiques (5 % des parois + liaison mur / plancher intermédiaire) et rendements sont des valeurs moyennes. Chauffage et eau chaude seulement, sans refroidissement, éclairage ni auxiliaires. À vérifier avec un diagnostiqueur certifié.</li></ul></details></section>
 </main>
+<footer class="lg"><p><b>Pré-diagnostic indicatif.</b> Cet outil ne remplace pas un diagnostic de performance énergétique (DPE) officiel, réalisé par un diagnostiqueur certifié, ni une étude thermique, un audit énergétique ou un devis. Les résultats et les montants d’aides sont des estimations simplifiées, sans valeur contractuelle ni réglementaire.</p><p>Fourni « en l’état », sans garantie d’aucune sorte ; l’auteur n’est pas responsable des décisions prises à partir des résultats. Vérifier les aides auprès de France Rénov’ ou de l’Anah.</p><p>© 2026 Stéphane Thevenot, tous droits réservés. Utilisation gratuite autorisée ; modification, copie, redistribution et revente interdites sans accord écrit de l’auteur. Voir le fichier LICENSE du dépôt.</p></footer>
 <script>
 const E={e:[1.9,.079],g:[1,.227],f:[1,.324],b:[1,.03]};
 const L={

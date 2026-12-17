@@ -1,0 +1,44 @@
+LICENCE D'UTILISATION — SIMULATEUR 3CL (pré-diagnostic énergétique)
+Copyright (c) 2026 Stéphane Thevenot. Tous droits réservés.
+https://bigdoc600.github.io/simulateur-3cl/
+
+1. OBJET
+Le présent fichier définit les conditions d'utilisation du logiciel « Simulateur 3CL » (pages web, scripts, icônes et documents associés), ci-après « le Logiciel ». Le code source est visible publiquement pour permettre la consultation et l'utilisation du Logiciel. Il ne s'agit pas d'un logiciel libre ou open source.
+
+2. CE QUI EST AUTORISÉ
+Toute personne peut, gratuitement :
+  a) utiliser le Logiciel, en ligne ou installé sur son appareil, à titre personnel ou professionnel ;
+  b) consulter le code source ;
+  c) partager le lien du site (https://bigdoc600.github.io/simulateur-3cl/) ;
+  d) réaliser un fork GitHub uniquement dans la mesure où les conditions d'utilisation de GitHub l'imposent, sans en tirer d'autre droit que la consultation.
+
+3. CE QUI EST INTERDIT SANS ACCORD ÉCRIT PRÉALABLE DE L'AUTEUR
+  a) modifier, adapter, traduire, décompiler ou créer une œuvre dérivée du Logiciel ;
+  b) copier, reproduire ou redistribuer tout ou partie du Logiciel, sous quelque forme que ce soit, sur un autre site, dépôt ou support ;
+  c) vendre, louer, sous-licencier ou proposer le Logiciel dans une offre commerciale (y compris intégré à un autre produit ou service) ;
+  d) supprimer ou altérer les mentions de copyright, la présente licence ou l'avertissement affichés dans le Logiciel ;
+  e) présenter le Logiciel ou ses résultats comme un diagnostic de performance énergétique (DPE) officiel ou comme émanant d'un organisme public ;
+  f) utiliser le nom de l'auteur pour promouvoir un produit ou un service sans son accord.
+
+4. NATURE DES RÉSULTATS — AVERTISSEMENT
+Le Logiciel est un pré-diagnostic indicatif inspiré de la méthode 3CL-DPE. Il ne remplace en aucun cas un DPE officiel réalisé par un diagnostiqueur certifié, un audit énergétique, une étude thermique, un devis d'entreprise ou l'avis d'un accompagnateur Rénov'. Les calculs sont simplifiés, les montants d'aides (MaPrimeRénov', CEE, éco-PTZ, TVA, etc.) sont estimatifs et susceptibles d'évoluer ; ils doivent être vérifiés auprès de France Rénov', de l'Anah ou du fournisseur de l'aide. Les résultats n'ont aucune valeur contractuelle ou réglementaire.
+
+5. ABSENCE DE GARANTIE ET LIMITATION DE RESPONSABILITÉ
+Le Logiciel est fourni « en l'état », sans garantie d'aucune sorte, expresse ou implicite (exactitude, exhaustivité, disponibilité, adéquation à un usage particulier). Dans les limites permises par la loi, l'auteur ne saurait être tenu responsable des dommages directs ou indirects résultant de l'utilisation du Logiciel ou des décisions prises sur la base de ses résultats (travaux, financement, location, vente, etc.).
+
+6. SOURCES ET DONNÉES TIERCES
+Le Logiciel s'appuie sur des textes et données publics (arrêtés, fiches CEE, barèmes de l'Anah, fiches techniques de fabricants) cités dans l'onglet « Sources et limites ». Ces sources restent la propriété de leurs titulaires respectifs ; le présent copyright ne porte que sur le Logiciel, sa structure, son code et sa présentation.
+
+7. DURÉE ET RÉSILIATION
+L'autorisation d'utilisation est accordée sans limite de durée, mais l'auteur peut la retirer à tout moment, notamment en cas de non-respect de la présente licence. L'auteur peut aussi modifier le Logiciel et la présente licence.
+
+8. DROIT APPLICABLE
+La présente licence est soumise au droit français. En cas de litige, et à défaut d'accord amiable, les tribunaux français sont compétents.
+
+9. CONTACT / DEMANDE D'AUTORISATION
+Pour toute demande d'autorisation (modification, intégration, usage commercial), contacter l'auteur via son profil LinkedIn : https://www.linkedin.com/in/stephane-thevenot-6a3815151
+
+--------------------------------------------------------------------
+ENGLISH SUMMARY (the French text prevails)
+Copyright (c) 2026 Stéphane Thevenot. All rights reserved.
+Free to use and to view the source. You may NOT modify, copy, redistribute, sell, sublicense or create derivative works, nor remove the notices, without the author's prior written permission. This is an indicative pre-assessment tool, not an official energy performance certificate (DPE). Provided "as is", without warranty of any kind; the author is not liable for decisions based on its results.
